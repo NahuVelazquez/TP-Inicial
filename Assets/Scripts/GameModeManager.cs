@@ -11,7 +11,7 @@ public class GameModeManager : MonoBehaviour
 
     [Header("Cámaras Cinemachine")]
     public CinemachineCamera camaraSolo;
-    public CinemachineCamera camaraMultiplayerCompartida;
+  
     public CinemachineCamera camaraP1;
     public CinemachineCamera camaraP2;
 
@@ -52,8 +52,7 @@ public class GameModeManager : MonoBehaviour
         camaraSolo.gameObject.SetActive(false);
 
         // Desactivamos la cámara multiplayer
-        // compartida que hicimos anteriormente
-        camaraMultiplayerCompartida.gameObject.SetActive(false);
+       
 
         // Activamos las dos cámaras nuevas
         camaraP1.gameObject.SetActive(true);
@@ -80,7 +79,7 @@ public class GameModeManager : MonoBehaviour
 
         camaraSolo.gameObject.SetActive(true);
 
-        camaraMultiplayerCompartida.gameObject.SetActive(false);
+       
 
         camaraP1.gameObject.SetActive(false);
         camaraP2.gameObject.SetActive(false);

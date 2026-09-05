@@ -37,12 +37,14 @@ public class AudioSettings : MonoBehaviour
     }
 
     public void GuardarYVolver()
-    {
-        PlayerPrefs.SetFloat(MUSIC_KEY, sliderMusica.value);
-        PlayerPrefs.SetFloat(SFX_KEY, sliderEfectos.value);
+{
+    PlayerPrefs.SetFloat(MUSIC_KEY, sliderMusica.value);
+    PlayerPrefs.SetFloat(SFX_KEY, sliderEfectos.value);
 
-        PlayerPrefs.Save();
+    PlayerPrefs.Save();
 
-        SceneManager.LoadScene("MenuInicial");
-    }
+    SceneManager.LoadScene("MenuInicial");
+}
+
+ 
 }
