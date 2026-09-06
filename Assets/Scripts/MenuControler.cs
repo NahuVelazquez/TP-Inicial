@@ -31,6 +31,11 @@ public void JugarMultiplayer()
     {
         SceneManager.LoadScene("Opciones");
     }
+
+    public void AbrirControles()
+    {
+        SceneManager.LoadScene("Controles");
+    }
     public void ComenzarJuego()
 {
     SceneManager.LoadScene("SampleScene");
