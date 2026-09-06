@@ -924,7 +924,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -900, y: 700}
+  m_AnchoredPosition: {x: -350, y: 435}
   m_SizeDelta: {x: 300, y: 190}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &50199890
@@ -16315,7 +16315,7 @@ Transform:
   m_GameObject: {fileID: 1162684907}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -20.74604, y: 9.728689, z: -0.2381401}
+  m_LocalPosition: {x: -15.47, y: 5.21, z: -6.05}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -21594,7 +21594,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1050, y: 650}
+  m_AnchoredPosition: {x: 799, y: 478}
   m_SizeDelta: {x: 200, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1533908422
@@ -22608,7 +22608,7 @@ MonoBehaviour:
   jugador1Movimiento: {fileID: 274894061}
   jugador2: {fileID: 1149668597}
   camaraSolo: {fileID: 1883673536}
-  camaraMultiplayerCompartida: {fileID: 1104895150}
+  camaraMultiplayerCompartida: {fileID: 0}
   camaraP1: {fileID: 95782179}
   camaraP2: {fileID: 1566739724}
   mainCameraSolo: {fileID: 330585543}
@@ -24835,7 +24835,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1200, y: 700}
+  m_AnchoredPosition: {x: -664, y: 433}
   m_SizeDelta: {x: 300, y: 190}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1838478109
@@ -27957,7 +27957,6 @@ SceneRoots:
   - {fileID: 1883673537}
   - {fileID: 95782180}
   - {fileID: 1566739725}
-  - {fileID: 1104895152}
   - {fileID: 222203743}
   - {fileID: 1623205799}
   - {fileID: 192298438}
