@@ -3308,7 +3308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 38a8d15df30a14649a3cde444ce10004, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  targetScore: 3
+  targetScore: 30
   isMultiplayer: 1
   gameOverPanel: {fileID: 72896374}
   gameOverResultText: {fileID: 245626065}
