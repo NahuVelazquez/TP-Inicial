@@ -1,17 +1,15 @@
 # Parkour Legends
 
-Juego de plataformas 3D hecho en Unity, para uno o dos jugadores, en el que hay que juntar estrellas antes de que se acabe el tiempo.
+Juego de plataformas 3D hecho en Unity, para uno o dos jugadores, en el que hay que juntar gemas antes de que se acabe el tiempo.
 
-<!-- Cuando tengas un GIF o una captura, guardala en docs/ y descomentá la línea de abajo:
 ![Parkour Legends](docs/demo.gif)
--->
 
 ## Cómo jugar
 
 **Descargá el juego** desde la sección [Releases](../../releases) (Windows), descomprimilo y abrí el `.exe`. No hace falta instalar Unity.
 
-- **Un jugador:** juntá la cantidad mínima de estrellas antes de que termine el temporizador para ganar.
-- **Dos jugadores (pantalla dividida):** gana quien junte más estrellas cuando se acaba el tiempo.
+- **Un jugador:** juntá 30 gemas antes de que termine el tiempo para ganar.
+- **Dos jugadores (pantalla dividida):** gana quien junte más gemas cuando se acaba el tiempo.
 - En el mapa hay **poderes de salto y de velocidad**. Si caés al agua o al vacío, volvés al punto de partida.
 
 ### Controles
@@ -29,7 +27,7 @@ También se puede jugar con joystick.
 
 - Modo de un jugador y modo de dos jugadores locales con pantalla dividida (Cinemachine).
 - Movimiento en tercera persona con el Input System de Unity.
-- Coleccionables: estrellas que suman puntos y poderes temporales de salto y velocidad.
+- Coleccionables: gemas que suman puntos y poderes temporales de salto y velocidad.
 - Temporizador, puntaje y pantalla de victoria o derrota.
 - Reaparición al caer al agua o al vacío, y ascensores.
 - Menú principal, reglas, controles, opciones de audio y pausa.
@@ -40,7 +38,7 @@ Es un trabajo práctico en equipo de la Tecnicatura Universitaria en Informátic
 
 - El diseño y la construcción del mapa y del escenario completos.
 - La programación del movimiento del personaje.
-- Los coleccionables: estrellas y poderes de salto y velocidad.
+- Los coleccionables: gemas y poderes de salto y velocidad.
 - La aplicación de animaciones al personaje, incluidos los bailes.
 
 ## Cómo abrir el proyecto
