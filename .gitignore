@@ -105,3 +105,7 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+# Build del juego (se publica como Release, no en el repo)
+/juego/
+/ParkourLegends-Windows.zip
